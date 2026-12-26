@@ -1,36 +1,26 @@
-# Applications of ICT (CMPE-113L) — Lab Portfolio
+# ICT Lab Portfolio — 2026-CYS-52
 
 **Student Name:** Rehan Rashid Ramay  
 **Registration Number:** 2026-CYS-52  
-**Degree Program:** B.Sc. Cyber Security (1st Semester, Session 2026)  
+**Course:** Applications of ICT (CMPE-113L)  
 **Department:** Department of Computer Engineering / Cyber Security  
 **Institution:** University of Engineering & Technology (UET), Lahore  
-**Course Instructor:** Ms. Aqsa Ilyas  
+**Instructor:** Ms. Aqsa Ilyas  
 
 ---
 
-## Repository Overview
+## Portfolio Structure
 
-This repository contains all completed lab manuals, implementations, outputs, and documentation for **CMPE-113L: Applications of ICT**. Each lab session is organized into a dedicated subfolder containing the submitted lab report PDF and a specific `README.md` detailing the objectives and tasks performed.
+### 1. Ms Word
+* **[Lab_Task_1](./Ms%20Word/Lab_Task_1):** Introduction to Documentation Tools — Formal section-change application letter, Annual Sports Gala 2026 promotional poster, and structured UET Lahore Student Bio-Data form.
 
----
+### 2. Ms Excel
+* **[Lab_Task_2(i)](./Ms%20Excel/Lab_Task_2(i)):** Introduction to Analysis Tools (Part 1) — 2026 monthly business expense bar chart, percentage distribution pie chart, and statistical functions (`SUM`, `MAX`, `MIN`, `AVERAGE`, `MEDIAN`, `STDEV`).
+* **[Lab_Task_2(ii)](./Ms%20Excel/Lab_Task_2(ii)):** Introduction to Analysis Tools (Part 2) — Conditional counting/aggregation (`COUNTIF`, `COUNTIFS`, `SUMIF`, `AVERAGEIF`), nested `IF` grading sheet, and weekly payroll sorting.
 
-## Lab Directory Index
-
-| Lab # | Date | Lab Title | Folder |
-| :--- | :--- | :--- | :--- |
-| **Lab 01** | 21/09/2026 | Introduction to Documentation Tools | [Lab-01-Documentation-Tools](./Lab-01-Documentation-Tools) |
-| **Lab 02 (i)** | 28/09/2026 | Introduction to Analysis Tools (Part 1) | [Lab-02A-Analysis-Tools-Part-1](./Lab-02A-Analysis-Tools-Part-1) |
-| **Lab 02 (ii)** | 05/10/2026 | Introduction to Analysis Tools (Part 2) | [Lab-02B-Analysis-Tools-Part-2](./Lab-02B-Analysis-Tools-Part-2) |
-| **Lab 03** | 12/10/2026 | Introduction to Snap! | [Lab-03-Introduction-to-Snap](./Lab-03-Introduction-to-Snap) |
-| **Lab 04 (i)** | 19/10/2026 | Conditioning and Variables in Snap! (Part 1) | [Lab-04A-Conditioning-and-Variables-Part-1](./Lab-04A-Conditioning-and-Variables-Part-1) |
-| **Lab 04 (ii)** | 26/10/2026 | Conditioning and Variables in Snap! (Part 2) | [Lab-04B-Conditioning-and-Variables-Part-2](./Lab-04B-Conditioning-and-Variables-Part-2) |
-| **Lab 05** | 16/11/2026 | Loops in Snap! | [Lab-05-Loops-in-Snap](./Lab-05-Loops-in-Snap) |
-| **Lab 06** | 30/11/2026 | Lists in Snap! | [Lab-06-Lists-in-Snap](./Lab-06-Lists-in-Snap) |
-| **Lab 07** | 06/12/2026 | Introduction to Python (PyCharm IDE) | [Lab-07-Introduction-to-Python](./Lab-07-Introduction-to-Python) |
-
----
-
-## Course Learning Outcomes (CLOs) Covered
-* **CLO 1:** Use state-of-the-art tools to develop professional documents, spreadsheets, web layouts, and presentations in various assignments.
-* **CLO 2:** Apply visual block-based programming (Snap!) and foundational Python scripting to solve computational problems using variables, conditionals, loops, and lists.
+### 3. Snap Programming
+* **[Lab_Task_3](./Snap%20Programming/Lab_Task_3):** Introduction to Snap! — Coordinate geometry, pen controls, regular polygons (pentagon/heptagon), rotated square patterns, and dynamic pen sizing.
+* **[Lab_Task_4(i)](./Snap%20Programming/Lab_Task_4(i)):** Custom Blocks & Variables (Part 1) — Parameterized polygon and flower blocks, random walk, two-car race simulation, and expanding rotated squares.
+* **[Lab_Task_4(ii)](./Snap%20Programming/Lab_Task_4(ii)):** Conditioning & Variables (Part 2) — Even/odd checker using modulo, weather temperature classifier, four-function calculator with zero-division check, and leap year detector.
+* **[Lab_Task_5](./Snap%20Programming/Lab_Task_5):** Loops in Snap! — Threshold-triggered `forever` loop, sentinel-controlled sum calculator, multi-level number guessing game, shopping budget simulator, reverse multiplication table, and digit sum calculator.
+* **[Lab_Task_6](./Snap%20Programming/Lab_Task_6):** Lists in Snap! — Random pair generator, higher-order list blocks (`map`, `keep`, `combine`), acronym builders, longest word finder, list item swapper, linear search/delete, and menu-driven library management system.
